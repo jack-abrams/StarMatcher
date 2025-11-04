@@ -1,0 +1,22 @@
+:root{
+  --bg:#081229;
+  --panel:#0b1530;
+  --accent:#ffd166;
+  --muted:#9fb0d3;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#021028, #04102a);color:#e6f0ff}
+#app{max-width:1240px;margin:20px auto;padding:18px}
+header{display:flex;flex-direction:column;gap:4px}
+.subtitle{color:var(--muted);margin-top:0}
+main{display:flex;gap:20px;margin-top:12px}
+.left,.right{flex:1}
+.map{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:8px;padding:6px}
+canvas{background:transparent;border-radius:6px;display:block;width:100%;height:auto;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+.controls{display:flex;gap:8px;align-items:center;margin-top:8px}
+button{background:var(--panel);color:var(--accent);border:1px solid rgba(255,255,255,0.04);padding:8px 12px;border-radius:6px;cursor:pointer}
+#status{margin-top:8px;color:var(--muted)}
+#result{margin-top:10px;background:rgba(255,255,255,0.02);padding:10px;border-radius:6px}
+footer{margin-top:12px;color:var(--muted);font-size:13px}
+
+@media (max-width:1000px){main{flex-direction:column}}

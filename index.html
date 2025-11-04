@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sky Doodle — MVP</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header>
+        <h1>Sky Doodle — Draw & Match</h1>
+        <p class="subtitle">Draw a simple line (5–12 points). Click Match to find a similar star pattern.</p>
+      </header>
+
+      <main>
+        <section class="left">
+          <canvas id="drawCanvas" width="600" height="600"></canvas>
+          <div class="controls">
+            <button id="undoBtn">Undo</button>
+            <button id="clearBtn">Clear</button>
+            <button id="matchBtn">Match</button>
+            <label for="pointsRange">Resample points: <span id="ptsLabel">7</span></label>
+            <input id="pointsRange" type="range" min="5" max="12" value="7" />
+          </div>
+          <div id="status">Ready</div>
+        </section>
+
+        <section class="right">
+          <div id="starMap" class="map">
+            <canvas id="starCanvas" width="600" height="600"></canvas>
+          </div>
+          <div id="result">
+            <h3>Match Result</h3>
+            <div id="matchInfo">No match yet.</div>
+          </div>
+        </section>
+      </main>
+
+      <footer>
+        <small>Prototype MVP — expand the star dataset to reach ~100 stars for production.</small>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
